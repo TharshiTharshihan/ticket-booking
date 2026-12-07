@@ -28,7 +28,7 @@ const Sidebar = () => {
       localStorage.removeItem("token");
       localStorage.removeItem("user");
       setIsOpen(false);
-      navigate("/login");
+      navigate("/login",{ replace: true });
     }
   };
 

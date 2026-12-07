@@ -23,8 +23,8 @@ import Profile from "./pages/Profile";
 import { ToastContainer } from "react-toastify";
 
 const ProtectedRoute = () => {
-  const user = true;
-  return user ? <Outlet /> : <Navigate to="/login" />;
+  const token = localStorage.getItem("token");
+  return token ? <Outlet /> : <Navigate to="/login" />;
 };
 
 function App() {

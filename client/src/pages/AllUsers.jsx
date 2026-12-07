@@ -144,18 +144,16 @@ const UserManagement = () => {
 
                   <td className="p-4">
                     <span
-                      className={`
-      px-3 py-1 rounded-full text-sm font-medium
-      ${
-        user.role === "admin"
-          ? "bg-red-100 text-red-600"
-          : user.role === "agent"
-            ? "bg-blue-100 text-blue-600"
-            : user.role === "user"
-              ? "bg-green-100 text-green-600"
-              : "bg-gray-100 text-gray-600"
-      }
-    `}
+                      className={` px-3 py-1 rounded-full text-sm font-medium ${
+                        user.role === "admin"
+                          ? "bg-red-100 text-red-600"
+                          : user.role === "agent"
+                            ? "bg-blue-100 text-blue-600"
+                            : user.role === "user"
+                              ? "bg-green-100 text-green-600"
+                              : "bg-gray-100 text-gray-600"
+                      }
+                              `}
                     >
                       {user.role}
                     </span>
